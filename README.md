@@ -19,7 +19,7 @@ The scenarios can be written using BDD methodology.
     
 On each declared step you can insert the calls defined from service classes -->
 
-## System Requirements: 
+## System Requirements Eliana Betzy: 
 + jdk: https://docs.oracle.com/en/java/javase/index.html 
 + maven: https://maven.apache.org/download.cgi 
 + git client: https://www.atlassian.com/git/tutorials/install-git 
